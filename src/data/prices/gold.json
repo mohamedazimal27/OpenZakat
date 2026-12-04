@@ -1,9 +1,9 @@
 {
-  "price_gram_24k": 150.995356,
-  "price_gram_22k": 138.41241,
-  "price_gram_21k": 132.120936,
-  "price_gram_18k": 113.246517,
+  "price_gram_24k": 119.880572,
+  "price_gram_22k": 109.890524,
+  "price_gram_21k": 104.8955,
+  "price_gram_18k": 89.910429,
   "currency": "USD",
-  "timestamp": "2026-05-15T08:46:56.299Z",
+  "timestamp": "2026-12-04T14:20:30.882Z",
   "source": "metalpriceapi"
 }
